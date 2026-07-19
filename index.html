@@ -1,0 +1,832 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Mahir Arefin — Co-Founder & Managing Director at Recent Technology. Programmer, web designer, Android app developer and UI/UX Designer based in Bangladesh.">
+  <title>Mahir Arefin — Portfolio</title>
+
+  <link rel="shortcut icon" href="./assets/images/fabicon.png" type="image/x-icon">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Mahir Arefin — Designer">
+  <meta property="og:description" content="Co-Founder & Managing Director at Recent Technology. Programmer, web designer, Android app developer and UI/UX Designer based in Bangladesh.">
+  <meta property="og:image" content="./assets/images/mahir.png">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Mahir Arefin — Designer">
+  <meta name="twitter:description" content="Co-Founder & Managing Director at Recent Technology. Programmer, web designer, Android app developer and UI/UX Designer based in Bangladesh.">
+  <meta name="twitter:image" content="./assets/images/mahir.png">
+  <meta name="theme-color" content="#1b2740">
+
+  <link rel="stylesheet" href="./assets/css/style.css">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@300;400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+  <script>
+    (function () {
+      var saved = localStorage.getItem("portfolio-theme");
+      var theme = saved || (window.matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark");
+      document.documentElement.setAttribute("data-theme", theme);
+    })();
+  </script>
+</head>
+
+<body>
+
+  <canvas id="galaxy-bg" aria-hidden="true"></canvas>
+  <div class="galaxy-fallback" aria-hidden="true"></div>
+  <div class="warp-flash" data-warp-flash aria-hidden="true"></div>
+
+  <svg class="astronaut" viewBox="0 0 100 150" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <ellipse cx="50" cy="100" rx="24" ry="30" fill="#e7e7ea"/>
+    <ellipse cx="50" cy="100" rx="24" ry="30" fill="none" stroke="#9aa0ab" stroke-width="1.5"/>
+    <rect x="40" y="118" width="20" height="10" rx="4" fill="hsl(352,62%,46%)"/>
+    <rect x="30" y="70" width="10" height="26" rx="5" fill="#d7d8dc" transform="rotate(18 35 83)"/>
+    <rect x="60" y="70" width="10" height="26" rx="5" fill="#d7d8dc" transform="rotate(-18 65 83)"/>
+    <rect x="38" y="126" width="10" height="20" rx="4" fill="#d7d8dc"/>
+    <rect x="52" y="126" width="10" height="20" rx="4" fill="#d7d8dc"/>
+    <rect x="42" y="60" width="16" height="16" rx="4" fill="#c7c9ce"/>
+    <circle cx="50" cy="45" r="26" fill="#f1f1f3" stroke="#9aa0ab" stroke-width="1.5"/>
+    <circle cx="50" cy="45" r="19" fill="#1b2740"/>
+    <circle cx="43" cy="38" r="4" fill="hsla(0,0%,100%,0.65)"/>
+    <circle cx="65" cy="30" r="1.6" fill="#fff"/>
+    <circle cx="70" cy="45" r="1.2" fill="#fff"/>
+    <circle cx="34" cy="52" r="1.3" fill="#fff"/>
+  </svg>
+
+  <button class="theme-toggle" data-theme-toggle aria-label="Toggle dark and light theme">
+    <ion-icon name="moon-outline" class="icon-moon"></ion-icon>
+    <ion-icon name="sunny-outline" class="icon-sun"></ion-icon>
+  </button>
+
+  <button class="back-to-top" data-back-to-top aria-label="Back to top">
+    <ion-icon name="arrow-up-outline"></ion-icon>
+  </button>
+
+  <main>
+
+    <aside class="sidebar" data-sidebar>
+
+      <div class="sidebar-info">
+
+        <figure class="avatar-box">
+          <img src="./assets/images/mahir.png" alt="Mahir Arefin" width="80">
+        </figure>
+
+        <div class="info-content">
+          <h1 class="name" title="Mahir Arefin">Mahir Arefin</h1>
+          <p class="title">Entrepreneur & Designer</p>
+        </div>
+
+        <button class="info_more-btn" data-sidebar-btn>
+          <span>Show Contacts</span>
+          <ion-icon name="chevron-down"></ion-icon>
+        </button>
+
+      </div>
+
+      <div class="sidebar-info_more">
+
+        <div class="separator"></div>
+
+        <ul class="contacts-list">
+
+          <li class="contact-item">
+            <div class="icon-box"><ion-icon name="mail-outline"></ion-icon></div>
+            <div class="contact-info">
+              <p class="contact-title">Email</p>
+              <a href="mailto:mahirarefin546@gmail.com" class="contact-link">mahirarefin2@gmail.com</a>
+            </div>
+          </li>
+
+          <li class="contact-item">
+            <div class="icon-box"><ion-icon name="phone-portrait-outline"></ion-icon></div>
+            <div class="contact-info">
+              <p class="contact-title">Phone</p>
+              <a href="tel:+8801976710014" class="contact-link">+880 1976 710014</a>
+            </div>
+          </li>
+
+          <li class="contact-item">
+            <div class="icon-box"><ion-icon name="calendar-outline"></ion-icon></div>
+            <div class="contact-info">
+              <p class="contact-title">Birthday</p>
+              <time datetime="2007-01-07">July 07, 2007</time>
+            </div>
+          </li>
+
+          <li class="contact-item">
+            <div class="icon-box"><ion-icon name="location-outline"></ion-icon></div>
+            <div class="contact-info">
+              <p class="contact-title">Location</p>
+              <address>Narsingdi, Dhaka, Bangladesh</address>
+            </div>
+          </li>
+
+        </ul>
+
+        <div class="separator"></div>
+
+        <ul class="social-list">
+
+          <li class="social-item">
+            <a href="https://www.facebook.com/mahirarefin2" class="social-link" aria-label="Facebook" target="_blank" rel="noopener">
+              <ion-icon name="logo-facebook"></ion-icon>
+            </a>
+          </li>
+
+          <li class="social-item">
+            <a href="https://www.instagram.com/mahir.arefin/" class="social-link" aria-label="Instagram" target="_blank" rel="noopener">
+              <ion-icon name="logo-instagram"></ion-icon>
+            </a>
+          </li>
+
+          <li class="social-item">
+            <a href="https://github.com/mahirarefin111" class="social-link" aria-label="GitHub" target="_blank" rel="noopener">
+              <ion-icon name="logo-github"></ion-icon>
+            </a>
+          </li>
+
+          <li class="social-item">
+            <a href="https://www.linkedin.com/in/mahir-arefin/" class="social-link" aria-label="LinkedIn" target="_blank" rel="noopener">
+              <ion-icon name="logo-linkedin"></ion-icon>
+            </a>
+          </li>
+
+        </ul>
+
+      </div>
+
+    </aside>
+
+    <div class="main-content">
+
+      <section class="hero reveal">
+        <div class="hero-rule"><span></span><span></span></div>
+
+        <p class="hero-eyebrow">Portfolio — Bangladesh</p>
+        <h2 class="hero-name">Mahir Arefin</h2>
+        <p class="hero-role"><span data-role-text></span><span class="cursor">|</span></p>
+
+        <p class="hero-lede">
+          I build clean, functional web and mobile products, and design brands that feel considered.
+          Three years into a craft I started as a curious student, now running Recent Technology and helping clients
+          turn ideas into working software.
+        </p>
+
+        <div class="hero-actions">
+          <button class="hero-btn primary" data-goto-page="portfolio">View my work</button>
+          <button class="hero-btn ghost" data-goto-page="contact">Get in touch</button>
+        </div>
+
+        <div class="hero-stats">
+          <div class="hero-stat"><strong>3+</strong><span>Years experience</span></div>
+          <div class="hero-stat"><strong>9</strong><span>Projects shipped</span></div>
+          <div class="hero-stat"><strong>5</strong><span>Core skills</span></div>
+        </div>
+      </section>
+
+      <nav class="navbar">
+        <ul class="navbar-list">
+          <li class="navbar-item"><button class="navbar-link  active" data-nav-link>About</button></li>
+          <li class="navbar-item"><button class="navbar-link" data-nav-link>Resume</button></li>
+          <li class="navbar-item"><button class="navbar-link" data-nav-link>Portfolio</button></li>
+          <li class="navbar-item"><button class="navbar-link" data-nav-link>Contact</button></li>
+        </ul>
+      </nav>
+
+      <article class="about  active" data-page="about">
+
+        <header>
+          <p class="eyebrow">about</p>
+          <h2 class="h2 article-title">About me</h2>
+        </header>
+
+        <section class="about-text reveal">
+          <p>
+            Hi! I'm Mahir Arefin — Co-Founder &amp; Managing Director at Recent Technology, and a Graphic Designer, web designer,
+            Android app developer, and UI/UX Designer. I have about three years of hands-on experience
+            across this field. If I had to describe myself in one sentence: I'm a speed learner, and I love
+            picking up new things.
+          </p>
+          <p>
+            I started coding while still in school, and it quickly became more than a skill — it's a
+            passion I can spend all day on. My goal is to teach programming to as many people as possible,
+            free of cost, and prove that money should never be the barrier to learning.
+          </p>
+        </section>
+
+        <section class="service reveal">
+
+          <p class="eyebrow">capabilities</p>
+          <h3 class="h3 service-title">What I'm doing</h3>
+
+          <ul class="service-list">
+
+            <li class="service-item">
+              <div class="service-icon-box"><img src="./assets/images/Web_design.svg" alt="design icon" width="40"></div>
+              <div class="service-content-box">
+                <h4 class="h4 service-item-title">Web design</h4>
+                <p class="service-item-text">I turn your design into working code within hours, using HTML, CSS, JavaScript and Bootstrap to build your website.</p>
+              </div>
+            </li>
+
+            <li class="service-item">
+              <div class="service-icon-box"><img src="./assets/images/Graphics_design.svg" alt="Graphics Design icon" width="40"></div>
+              <div class="service-content-box">
+                <h4 class="h4 service-item-title">Graphics Design</h4>
+                <p class="service-item-text">I turn your idea into a finished graphic within an hour — I've been working in graphic design for the last 3 years.</p>
+              </div>
+            </li>
+
+            <li class="service-item">
+              <div class="service-icon-box"><img src="./assets/images/mobile_app.svg" alt="mobile app icon" width="40"></div>
+              <div class="service-content-box">
+                <h4 class="h4 service-item-title">Mobile apps</h4>
+                <p class="service-item-text">I professionally build Android apps and design for iOS, end to end.</p>
+              </div>
+            </li>
+
+            <li class="service-item">
+              <div class="service-icon-box"><img src="./assets/images/clean_code.svg" alt="clean code icon" width="40"></div>
+              <div class="service-content-box">
+                <h4 class="h4 service-item-title">Clean Code</h4>
+                <p class="service-item-text">I write neat, well-organized code that any developer picking it up can follow.</p>
+              </div>
+            </li>
+
+            <li class="service-item">
+              <div class="service-icon-box"><img src="./assets/images/support.svg" alt="support icon" width="40"></div>
+              <div class="service-content-box">
+                <h4 class="h4 service-item-title">Great Support</h4>
+                <p class="service-item-text">Support matters — I stay reachable and responsive for every client, every time.</p>
+              </div>
+            </li>
+
+            <li class="service-item">
+              <div class="service-icon-box"><img src="./assets/images/presentation.svg" alt="presentation icon" width="40"></div>
+              <div class="service-content-box">
+                <h4 class="h4 service-item-title">Presentation</h4>
+                <p class="service-item-text">I build polished PowerPoint presentations that make your ideas easy to follow.</p>
+              </div>
+            </li>
+
+          </ul>
+
+        </section>
+
+        <section class="testimonials reveal">
+
+          <p class="eyebrow">feedback</p>
+          <h3 class="h3 testimonials-title">Testimonials</h3>
+
+          <div class="testimonials-carousel">
+
+            <button class="testimonial-arrow prev" data-testimonial-prev aria-label="Previous testimonial">
+              <ion-icon name="chevron-back-outline"></ion-icon>
+            </button>
+
+            <ul class="testimonials-list has-scrollbar" data-testimonials-list>
+
+              <li class="testimonials-item">
+                <div class="content-card" data-testimonials-item>
+                  <figure class="testimonials-avatar-box">
+                    <img src="./assets/images/Mahasin.png" alt="Mahasin Sarkar" width="60" data-testimonials-avatar>
+                  </figure>
+                  <h4 class="h4 testimonials-item-title" data-testimonials-title>Mahasin Sarkar</h4>
+                  <div class="testimonials-text" data-testimonials-text>
+                    <p>I forgot all of my anger on Mahir Arefin while I see his work. He is too talented. I love to work with him.</p>
+                  </div>
+                </div>
+              </li>
+
+              <li class="testimonials-item">
+                <div class="content-card" data-testimonials-item>
+                  <figure class="testimonials-avatar-box">
+                    <img src="./assets/images/Hanif.png" alt="Hanif Sangkate Rohan" width="60" data-testimonials-avatar>
+                  </figure>
+                  <h4 class="h4 testimonials-item-title" data-testimonials-title>Hanif Sangkate Rohan</h4>
+                  <div class="testimonials-text" data-testimonials-text>
+                    <p>His work is simply amazing, I have learned a lot from him.</p>
+                  </div>
+                </div>
+              </li>
+
+              <li class="testimonials-item">
+                <div class="content-card" data-testimonials-item>
+                  <figure class="testimonials-avatar-box">
+                    <img src="./assets/images/Ujjal.png" alt="Ujjal Kumar Das" width="60" data-testimonials-avatar>
+                  </figure>
+                  <h4 class="h4 testimonials-item-title" data-testimonials-title>Ujjal Kumar Das</h4>
+                  <div class="testimonials-text" data-testimonials-text>
+                    <p>Her works are very neat and beautiful and she works very neatly and I like these works very much.</p>
+                  </div>
+                </div>
+              </li>
+
+            </ul>
+
+            <button class="testimonial-arrow next" data-testimonial-next aria-label="Next testimonial">
+              <ion-icon name="chevron-forward-outline"></ion-icon>
+            </button>
+
+          </div>
+
+        </section>
+
+        <div class="modal-container" data-modal-container>
+          <div class="overlay" data-overlay></div>
+          <section class="testimonials-modal">
+            <button class="modal-close-btn" data-modal-close-btn aria-label="Close">
+              <ion-icon name="close-outline"></ion-icon>
+            </button>
+            <div class="modal-img-wrapper">
+              <figure class="modal-avatar-box">
+                <img src="./assets/images/avatar-1.png" alt="Daniel lewis" width="80" data-modal-img>
+              </figure>
+              <img src="./assets/images/icon-quote.svg" alt="quote icon">
+            </div>
+            <div class="modal-content">
+              <h4 class="h3 modal-title" data-modal-title>Daniel lewis</h4>
+              <div data-modal-text>
+                <p>Richard was hired to create a corporate identity. We were very pleased with the work done.</p>
+              </div>
+            </div>
+          </section>
+        </div>
+
+        <div class="separator"></div>
+
+        <section class="pricing reveal">
+          <div class="pricing-panel">
+
+          <p class="eyebrow">pricing plan</p>
+          <h3 class="h3 pricing-title">Worried about design costs?</h3>
+          <p class="pricing-subtitle">I offer simple packages — no fluff, just fast, clean, startup-ready design.</p>
+
+          <ul class="pricing-list">
+
+            <li class="pricing-card">
+              <span class="pricing-icon">⚡</span>
+              <h4 class="pricing-name">Pitch Ready MVP</h4>
+              <p class="pricing-desc">For landing pages or pitching early ideas</p>
+              <ul class="pricing-features">
+                <li><ion-icon name="checkmark-outline"></ion-icon> Logo &amp; branding designs</li>
+                <li><ion-icon name="checkmark-outline"></ion-icon> 1 landing page</li>
+                <li><ion-icon name="checkmark-outline"></ion-icon> Up to 10 app or web screens</li>
+                <li><ion-icon name="checkmark-outline"></ion-icon> Delivery in 3 days</li>
+              </ul>
+              <div class="pricing-foot">
+                <span class="pricing-price">$2,500</span>
+                <p class="pricing-price-note">One-time payment*</p>
+              </div>
+            </li>
+
+            <li class="pricing-card featured">
+              <span class="pricing-badge">🔥 Most popular</span>
+              <span class="pricing-icon">🚀</span>
+              <h4 class="pricing-name">Production Ready MVP</h4>
+              <p class="pricing-desc">For building your full MVP and pitch deck</p>
+              <ul class="pricing-features">
+                <li><ion-icon name="checkmark-outline"></ion-icon> Logo &amp; branding designs</li>
+                <li><ion-icon name="checkmark-outline"></ion-icon> 1 landing page + 3 sub-pages</li>
+                <li><ion-icon name="checkmark-outline"></ion-icon> Up to 20 app or web screens</li>
+                <li><ion-icon name="checkmark-outline"></ion-icon> Delivered in 7 days</li>
+                <li><ion-icon name="checkmark-outline"></ion-icon> Pitch deck design</li>
+              </ul>
+              <div class="pricing-foot">
+                <span class="pricing-price">$5,500</span>
+                <p class="pricing-price-note">One-time payment*</p>
+              </div>
+            </li>
+
+            <li class="pricing-card">
+              <span class="pricing-icon">🧠</span>
+              <h4 class="pricing-name">Full Product Design</h4>
+              <p class="pricing-desc">For growing startups or teams building full products</p>
+              <ul class="pricing-features">
+                <li><ion-icon name="checkmark-outline"></ion-icon> Logo &amp; brand identity</li>
+                <li><ion-icon name="checkmark-outline"></ion-icon> Entire website</li>
+                <li><ion-icon name="checkmark-outline"></ion-icon> Full product — web app / SaaS / mobile</li>
+                <li><ion-icon name="checkmark-outline"></ion-icon> Ongoing design support for 4 weeks</li>
+                <li><ion-icon name="checkmark-outline"></ion-icon> Strategic design &amp; product decisions</li>
+                <li><ion-icon name="checkmark-outline"></ion-icon> Additional mid-level designer included</li>
+              </ul>
+              <div class="pricing-foot">
+                <span class="pricing-price">$9,999</span>
+                <p class="pricing-price-note">Per month / 160 hours</p>
+              </div>
+            </li>
+
+          </ul>
+
+          <p class="pricing-note">
+            No fluff. Just fast, clean, startup-ready design.<br>
+            Unlimited revisions. Fixed and flat pricing. No surprises.
+          </p>
+
+          <div class="pricing-cta">
+            <a href="https://cal.com/mahir-arefin-nnjhat/30min" class="hero-btn primary" target="_blank" rel="noopener">Book a Call</a>
+            <span class="pricing-cta-or">or</span>
+            <a href="https://wa.me/+8801976710014" class="hero-btn ghost" target="_blank" rel="noopener">Chat with Me</a>
+          </div>
+
+          </div>
+        </section>
+
+      </article>
+
+      <article class="resume" data-page="resume">
+
+        <header class="resume-header">
+          <div>
+            <p class="eyebrow">career</p>
+            <h2 class="h2 article-title">Resume</h2>
+          </div>
+          <a href="./assets/Mahir Arefin_resume.pdf" class="hero-btn primary resume-dl-btn" target="_blank" rel="noopener" download>
+            <ion-icon name="download-outline"></ion-icon> Download Resume
+          </a>
+        </header>
+
+        <section class="timeline reveal">
+          <div class="title-wrapper">
+            <div class="icon-box"><ion-icon name="book-outline"></ion-icon></div>
+            <h3 class="h3">Experience</h3>
+          </div>
+
+          <ol class="timeline-list">
+            <li class="timeline-item">
+              <h4 class="h4 timeline-item-title">Programming</h4>
+              <span>2017 — Present</span>
+              <p class="timeline-text">I started programming in 2017 and have been Founder &amp; Director at EduTock since 2023. I've had the privilege of working with a wide range of clients overseas.</p>
+            </li>
+            <li class="timeline-item">
+              <h4 class="h4 timeline-item-title">Graphics Design</h4>
+              <span>2021 — 2023</span>
+              <p class="timeline-text">For two to three years I worked as a logo designer with various companies, and I still take on logo design work across several sectors today.</p>
+            </li>
+            <li class="timeline-item">
+              <h4 class="h4 timeline-item-title">Mobile App Developer</h4>
+              <span>2018 — 2023</span>
+              <p class="timeline-text">I've been building on Android since the start of my programming journey. I'm now a professional Android developer with multiple apps live on the Play Store.</p>
+            </li>
+          </ol>
+        </section>
+
+        <section class="skill reveal">
+          <p class="eyebrow">skill-set</p>
+          <h3 class="h3 skills-title">My skills</h3>
+
+          <ul class="skills-list content-card">
+            <li class="skills-item">
+              <div class="title-wrapper"><h5 class="h5">Web design</h5><data value="80">80%</data></div>
+              <div class="skill-progress-bg"><div class="skill-progress-fill" style="width: 80%;"></div></div>
+            </li>
+            <li class="skills-item">
+              <div class="title-wrapper"><h5 class="h5">Graphic design</h5><data value="70">70%</data></div>
+              <div class="skill-progress-bg"><div class="skill-progress-fill" style="width: 70%;"></div></div>
+            </li>
+            <li class="skills-item">
+              <div class="title-wrapper"><h5 class="h5">Mobile App Development</h5><data value="90">90%</data></div>
+              <div class="skill-progress-bg"><div class="skill-progress-fill" style="width: 90%;"></div></div>
+            </li>
+            <li class="skills-item">
+              <div class="title-wrapper"><h5 class="h5">HTML</h5><data value="100">100%</data></div>
+              <div class="skill-progress-bg"><div class="skill-progress-fill" style="width: 100%;"></div></div>
+            </li>
+            <li class="skills-item">
+              <div class="title-wrapper"><h5 class="h5">CSS</h5><data value="80">80%</data></div>
+              <div class="skill-progress-bg"><div class="skill-progress-fill" style="width: 80%;"></div></div>
+            </li>
+            <li class="skills-item">
+              <div class="title-wrapper"><h5 class="h5">JavaScript</h5><data value="75">75%</data></div>
+              <div class="skill-progress-bg"><div class="skill-progress-fill" style="width: 75%;"></div></div>
+            </li>
+            <li class="skills-item">
+              <div class="title-wrapper"><h5 class="h5">Java</h5><data value="90">90%</data></div>
+              <div class="skill-progress-bg"><div class="skill-progress-fill" style="width: 90%;"></div></div>
+            </li>
+            <li class="skills-item">
+              <div class="title-wrapper"><h5 class="h5">PHP</h5><data value="90">90%</data></div>
+              <div class="skill-progress-bg"><div class="skill-progress-fill" style="width: 90%;"></div></div>
+            </li>
+            <li class="skills-item">
+              <div class="title-wrapper"><h5 class="h5">Microsoft Office</h5><data value="85">85%</data></div>
+              <div class="skill-progress-bg"><div class="skill-progress-fill" style="width: 85%;"></div></div>
+            </li>
+          </ul>
+        </section>
+
+      </article>
+
+      <article class="portfolio" data-page="portfolio">
+
+        <header>
+          <p class="eyebrow">selected-work</p>
+          <h2 class="h2 article-title">Portfolio</h2>
+        </header>
+
+        <section class="projects reveal">
+
+          <p class="sr-only" role="status" aria-live="polite" data-filter-status></p>
+
+          <ul class="filter-list">
+            <li class="filter-item"><button class="active" data-filter-btn>All</button></li>
+            <li class="filter-item"><button data-filter-btn>Web design</button></li>
+            <li class="filter-item"><button data-filter-btn>Applications</button></li>
+            <li class="filter-item"><button data-filter-btn>Graphic Design</button></li>
+          </ul>
+
+          <div class="filter-select-box">
+            <button class="filter-select" data-select>
+              <div class="select-value" data-selecct-value>Select category</div>
+              <div class="select-icon"><ion-icon name="chevron-down"></ion-icon></div>
+            </button>
+            <ul class="select-list">
+              <li class="select-item"><button data-select-item>All</button></li>
+              <li class="select-item"><button data-select-item>Web design</button></li>
+              <li class="select-item"><button data-select-item>Applications</button></li>
+              <li class="select-item"><button data-select-item>Graphic Design</button></li>
+            </ul>
+          </div>
+
+          <ul class="project-list">
+
+            <li class="project-item  active" data-filter-item data-category="graphic design">
+              <a href="#" data-lightbox-trigger>
+                <figure class="project-img">
+                  <div class="project-item-icon-box"><ion-icon name="eye-outline"></ion-icon></div>
+                  <img src="./assets/images/project-1.jpg" alt="finance" loading="lazy">
+                </figure>
+                <h3 class="project-title">Finance</h3>
+                <p class="project-category">Graphic Design</p>
+              </a>
+            </li>
+
+            <li class="project-item  active" data-filter-item data-category="graphic design">
+              <a href="#" data-lightbox-trigger>
+                <figure class="project-img">
+                  <div class="project-item-icon-box"><ion-icon name="eye-outline"></ion-icon></div>
+                  <img src="./assets/images/project-2.png" alt="orizon" loading="lazy">
+                </figure>
+                <h3 class="project-title">Orizon</h3>
+                <p class="project-category">Graphic Design</p>
+              </a>
+            </li>
+
+            <li class="project-item  active" data-filter-item data-category="web design">
+              <a href="#" data-lightbox-trigger>
+                <figure class="project-img">
+                  <div class="project-item-icon-box"><ion-icon name="eye-outline"></ion-icon></div>
+                  <img src="./assets/images/project-3.jpg" alt="fundo" loading="lazy">
+                </figure>
+                <h3 class="project-title">Fundo</h3>
+                <p class="project-category">Web design</p>
+              </a>
+            </li>
+
+            <li class="project-item  active" data-filter-item data-category="applications">
+              <a href="#" data-lightbox-trigger>
+                <figure class="project-img">
+                  <div class="project-item-icon-box"><ion-icon name="eye-outline"></ion-icon></div>
+                  <img src="./assets/images/project-4.png" alt="brawlhalla" loading="lazy">
+                </figure>
+                <h3 class="project-title">Brawlhalla</h3>
+                <p class="project-category">Applications</p>
+              </a>
+            </li>
+
+            <li class="project-item  active" data-filter-item data-category="web design">
+              <a href="#" data-lightbox-trigger>
+                <figure class="project-img">
+                  <div class="project-item-icon-box"><ion-icon name="eye-outline"></ion-icon></div>
+                  <img src="./assets/images/project-5.png" alt="dsm." loading="lazy">
+                </figure>
+                <h3 class="project-title">DSM.</h3>
+                <p class="project-category">Web design</p>
+              </a>
+            </li>
+
+            <li class="project-item  active" data-filter-item data-category="web design">
+              <a href="#" data-lightbox-trigger>
+                <figure class="project-img">
+                  <div class="project-item-icon-box"><ion-icon name="eye-outline"></ion-icon></div>
+                  <img src="./assets/images/project-6.png" alt="metaspark" loading="lazy">
+                </figure>
+                <h3 class="project-title">MetaSpark</h3>
+                <p class="project-category">Web design</p>
+              </a>
+            </li>
+
+            <li class="project-item  active" data-filter-item data-category="graphic design">
+              <a href="#" data-lightbox-trigger>
+                <figure class="project-img">
+                  <div class="project-item-icon-box"><ion-icon name="eye-outline"></ion-icon></div>
+                  <img src="./assets/images/project-7.png" alt="summary" loading="lazy">
+                </figure>
+                <h3 class="project-title">Summary</h3>
+                <p class="project-category">Graphic Design</p>
+              </a>
+            </li>
+
+            <li class="project-item  active" data-filter-item data-category="applications">
+              <a href="#" data-lightbox-trigger>
+                <figure class="project-img">
+                  <div class="project-item-icon-box"><ion-icon name="eye-outline"></ion-icon></div>
+                  <img src="./assets/images/project-8.jpg" alt="task manager" loading="lazy">
+                </figure>
+                <h3 class="project-title">Task Manager</h3>
+                <p class="project-category">Applications</p>
+              </a>
+            </li>
+
+            <li class="project-item  active" data-filter-item data-category="graphic design">
+              <a href="#" data-lightbox-trigger>
+                <figure class="project-img">
+                  <div class="project-item-icon-box"><ion-icon name="eye-outline"></ion-icon></div>
+                  <img src="./assets/images/project-9.png" alt="arrival" loading="lazy">
+                </figure>
+                <h3 class="project-title">Arrival</h3>
+                <p class="project-category">Graphic Design</p>
+              </a>
+            </li>
+
+          </ul>
+
+        </section>
+
+      </article>
+
+      <article class="contact" data-page="contact">
+
+        <header>
+          <p class="eyebrow">say-hello</p>
+          <h2 class="h2 article-title">Contact</h2>
+        </header>
+
+        <section class="mapbox reveal" data-mapbox>
+          <figure>
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d58351.278363952224!2d90.64250851496756!3d23.926651132559247!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3754304ce44c5b21%3A0xce082a3c68682738!2z4Kao4Kaw4Ka44Ka_4KaC4Kam4KeA!5e0!3m2!1sbn!2sbd!4v1694623014450!5m2!1sbn!2sbd"
+              width="400"
+              height="300"
+              loading="lazy"
+              title="Narsingdi, Dhaka, Bangladesh map">
+            </iframe>
+          </figure>
+        </section>
+
+        <section class="contact-form reveal">
+
+          <h3 class="h3 form-title">Send a message</h3>
+
+          <form class="form" data-form action="https://formsubmit.co/mahirarefin546@gmail.com" method="POST">
+
+            <div class="input-wrapper">
+              <div class="form-field">
+                <input type="text" name="fullname" class="form-input" placeholder="Full name" required data-form-input>
+              </div>
+              <div class="form-field">
+                <input type="email" name="email" class="form-input" placeholder="Email address" required data-form-input>
+              </div>
+            </div>
+
+            <div class="form-field">
+              <textarea name="message" class="form-input" placeholder="Your message" required data-form-input></textarea>
+            </div>
+
+            <button class="form-btn" type="submit" disabled data-form-btn>
+              <span class="btn-text" style="display:flex; align-items:center; gap:10px;">
+                <ion-icon name="paper-plane"></ion-icon>
+                <span>Send Message</span>
+              </span>
+              <span class="spinner"></span>
+            </button>
+
+          </form>
+
+          <div id="success-message" style="display: none;">
+            Thanks — your message has been sent. I'll get back to you soon.
+          </div>
+
+        </section>
+
+      </article>
+
+    </div>
+
+  </main>
+
+  <footer class="site-footer reveal">
+
+    <div class="footer-grid">
+
+      <div class="footer-intro">
+
+        <figure class="footer-avatar">
+          <img src="./assets/images/mahir.png" alt="Mahir Arefin">
+        </figure>
+
+        <h2 class="footer-name">Let's build something together.</h2>
+
+        <p class="footer-tag">
+          I care about turning your idea into a product you're proud to launch — clean code,
+          considered design, and support the whole way through.
+        </p>
+
+        <p class="footer-status"><span class="status-dot"></span> Available for new projects</p>
+
+        <div class="footer-btns">
+          <a href="mailto:mahirarefin546@gmail.com" class="hero-btn primary">
+            <ion-icon name="mail-outline"></ion-icon> Email Me
+          </a>
+          <button class="hero-btn ghost" data-goto-page="portfolio">
+            <ion-icon name="briefcase-outline"></ion-icon> View Work
+          </button>
+        </div>
+
+      </div>
+
+      <div class="footer-links">
+
+        <a href="https://www.facebook.com/mahirarefin2" class="footer-card" target="_blank" rel="noopener">
+          <span class="footer-card-label">Follow</span>
+          <ion-icon name="logo-facebook"></ion-icon>
+          <span class="footer-card-name">Facebook</span>
+        </a>
+
+        <a href="https://twitter.com/MahirArefin7" class="footer-card" target="_blank" rel="noopener">
+          <span class="footer-card-label">Follow</span>
+          <ion-icon name="logo-twitter"></ion-icon>
+          <span class="footer-card-name">Twitter / X</span>
+        </a>
+
+        <a href="https://www.instagram.com/mahir.arefin/" class="footer-card" target="_blank" rel="noopener">
+          <span class="footer-card-label">Follow</span>
+          <ion-icon name="logo-instagram"></ion-icon>
+          <span class="footer-card-name">Instagram</span>
+        </a>
+
+        <a href="https://github.com/mahirarefin111" class="footer-card" target="_blank" rel="noopener">
+          <span class="footer-card-label">Code</span>
+          <ion-icon name="logo-github"></ion-icon>
+          <span class="footer-card-name">GitHub</span>
+        </a>
+
+        <a href="https://www.linkedin.com/in/mahir-arefin/" class="footer-card" target="_blank" rel="noopener">
+          <span class="footer-card-label">Connect</span>
+          <ion-icon name="logo-linkedin"></ion-icon>
+          <span class="footer-card-name">LinkedIn</span>
+        </a>
+
+        <a href="https://play.google.com/store/apps/details?id=com.recent.recent" class="footer-card" target="_blank" rel="noopener">
+          <span class="footer-card-label">Visit</span>
+          <ion-icon name="globe-outline"></ion-icon>
+          <span class="footer-card-name">Recent Technology</span>
+        </a>
+
+        <a href="mailto:mahirarefin546@gmail.com" class="footer-card mail-card">
+          <span class="footer-card-label">Or, send a mail</span>
+          <ion-icon name="mail-outline"></ion-icon>
+          <span class="footer-card-name">mahirarefin2@gmail.com</span>
+        </a>
+
+      </div>
+
+    </div>
+
+    <p class="footer-bottom">© 2026 Mahir Arefin. Built with care in Bangladesh.</p>
+
+  </footer>
+
+  <!-- portfolio image lightbox -->
+  <div class="lightbox" data-lightbox aria-hidden="true">
+    <button class="lightbox-close" data-lightbox-close aria-label="Close image">
+      <ion-icon name="close-outline"></ion-icon>
+    </button>
+    <button class="lightbox-nav prev" data-lightbox-prev aria-label="Previous project image">
+      <ion-icon name="chevron-back-outline"></ion-icon>
+    </button>
+    <figure class="lightbox-stage" data-lightbox-stage>
+      <img src="" alt="" data-lightbox-img>
+      <figcaption class="lightbox-caption" data-lightbox-caption></figcaption>
+    </figure>
+    <button class="lightbox-nav next" data-lightbox-next aria-label="Next project image">
+      <ion-icon name="chevron-forward-outline"></ion-icon>
+    </button>
+    <p class="lightbox-hint">Click the image to zoom · Use ← → to browse</p>
+  </div>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="./assets/js/script.js"></script>
+
+  <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
+  <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
+
+</body>
+
+</html>
